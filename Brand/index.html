@@ -1,0 +1,238 @@
+<!--<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alma Tropical</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="./CSS/stylesheet.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-eyebrow">✧ Brand Foundation ✧</div>
+  <h1 class="header-title">Alma Tropical</h1>
+  <p>ラテンの魂で生きる、日本人女性のための場所</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" onclick="showTab('concept')">コンセプト</button>
+  <button class="tab" onclick="showTab('persona')">ペルソナ</button>
+  <button class="tab" onclick="showTab('articles')">カテゴリー</button>
+  <button class="tab" onclick="showTab('articles')">記事</button>
+</div>
+
+<div class="content">
+
+  <div id="concept" class="tabContent">
+    <div class="card">
+      <h3 class="card-label label-rose">MISSION</h3>
+      <p class="card-text" style="color:#f0e8e0">ラテンの魂と日本の繊細さを融合させ、日本人女性に「もっと自由に、もっと愛深く生きる」インスピレーションを届ける。</p>
+    </div>
+    <div class="card">
+      <h3 class="card-label label-violet">VISION</h3>
+      <p class="card-text" style="color:#e8e0f0">大胆で愛に溢れ、自分の人生を楽しむ女性を増やす。</p>
+    </div>
+  </div>
+  <div class="card card-gold">
+    <div class="card-label label-gold">BRAND VALUE</div>
+    <div class="chips">
+      <span class="chip">Amor (愛)</span>
+      <span class="chip">Libertad (自由)</span>
+      <span class="chip">Fuerza (強さ)</span>
+      <span class="chip">Alegria (喜び)</span>
+      <span class="chip">Autenticidad (本物であること)</span>
+    </div>
+  </div>
+
+  <div id="persona" class="tabContent" style="display:none;">
+    <div class="card">
+      <h3>カナ（24歳）</h3>
+      <ul>
+        <li>アメリカに住む日本人女性</li>
+        <li>ラテン文化に憧れ</li>
+        <li>恋愛と自己成長に関心</li>
+      </ul>
+      <p><strong>悩み:</strong> 自分らしく生きることへの迷い</p>
+      <p><strong>理想:</strong> 情熱的で自由な人生</p>
+    </div>
+  </div>
+
+  <div id="articles" class="tabContent" style="display:none;">
+    <div class="card">01 エクアドル女性から学ぶ愛</div>
+    <div class="card">02 Karol Gと自由</div>
+    <div class="card">03 ラテン習慣</div>
+    <div class="card">04 スペイン語の愛の言葉</div>
+  </div>
+
+</div>
+
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alma Tropical — Brand Foundation</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="./CSS/stylesheet.css">
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+  <div class="header-eyebrow">✦ Brand Foundation ✦</div>
+  <h1 class="header-title">Alma Tropical</h1>
+  <p class="header-sub">ラテンの魂で生きる、日本人女性のための場所</p>
+</header>
+
+<!-- TABS -->
+
+<nav class="tabs">
+<button class="tab-btn active" data-tab="concept">コンセプト</button>
+<button class="tab-btn" data-tab="persona">ペルソナ</button>
+  <button class="tab-btn" data-tab="categories">カテゴリー</button>
+  <button class="tab-btn" data-tab="articles">記事アイデア</button>
+  <button class="tab-btn" data-tab="schedule">スケジュール</button>
+</nav>
+
+<!-- CONTENT -->
+
+<main class="content">
+
+  <!-- CONCEPT -->
+
+  <section id="concept" class="section active">
+    <div class="card card-rose">
+      <div class="card-label label-rose">MISSION</div>
+      <p class="card-text" style="color:#f0e8e0;">
+        ラテンの魂と日本の繊細さを融合させ、日本人女性に「もっと自由に、もっと愛深く生きる」インスピレーションを届ける。
+      </p>
+    </div>
+    <div class="card card-violet">
+      <div class="card-label label-violet">VISION</div>
+      <p class="card-text" style="color:#e8e0f0;">
+        Karol Gのように大胆で、愛に溢れ、自分の人生を踊るように生きる女性を増やす。
+      </p>
+    </div>
+    <div class="card card-gold">
+      <div class="card-label label-gold">BRAND VALUES</div>
+      <div class="chips">
+        <span class="chip">Amor（愛）</span>
+        <span class="chip">Libertad（自由）</span>
+        <span class="chip">Fuerza（強さ）</span>
+        <span class="chip">Alegría（喜び）</span>
+        <span class="chip">Autenticidad（本物であること）</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONA -->
+
+  <section id="persona" class="section">
+    <div class="card card-mint">
+      <div class="card-label label-mint">TARGET PERSONA</div>
+      <div class="persona-name">カナ / 24歳</div>
+      <div class="persona-list">
+        <div class="persona-item"><span class="dot">✦</span><span>東京の大学に通ってた日本人女性</span></div>
+        <div class="persona-item"><span class="dot">✦</span><span>日常に「もっと何か」を求めている</span></div>
+        <div class="persona-item"><span class="dot">✦</span><span>Fashionやカフェ、食べることが好き</span></div>
+        <div class="persona-item"><span class="dot">✦</span><span>スペイン語や海外文化に憧れがある</span></div>
+        <div class="persona-item"><span class="dot">✦</span><span>恋愛や自己成長について深く考えたい</span></div>
+        <div class="persona-item"><span class="dot">✦</span><span>SNSで「本音」を話すインフルエンサーに共感する</span></div>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="card card-rose">
+        <div class="card-label label-rose">PAIN POINT</div>
+        <p style="font-size:13px;color:#f0c0c8;line-height:1.75;">型にはまった日本社会で、自分らしく生きることへの迷いがある</p>
+      </div>
+      <div class="card card-gold">
+        <div class="card-label label-gold">DREAM</div>
+        <p style="font-size:13px;color:#fde68a;line-height:1.75;">自分の気持ちに正直に、もっと情熱的に生きたい</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+
+  <section id="categories" class="section">
+    <div class="cat-card" style="border-left:3px solid var(--violet);">
+      <div class="cat-icon">🌺</div>
+      <div><div class="cat-name">Alma（魂）</div><div class="cat-desc">ラテンマインド・心の持ち方・人生哲学</div></div>
+    </div>
+    <div class="cat-card" style="border-left:3px solid var(--rose);">
+      <div class="cat-icon">💛</div>
+      <div><div class="cat-name">Amor（愛）</div><div class="cat-desc">恋愛・自己愛・人間関係の本音</div></div>
+    </div>
+    <div class="cat-card" style="border-left:3px solid var(--mint);">
+      <div class="cat-icon">🌴</div>
+      <div><div class="cat-name">Tropical Life</div><div class="cat-desc">エクアドル・ラテン文化・ライフスタイル</div></div>
+    </div>
+    <div class="cat-card" style="border-left:3px solid var(--gold);">
+      <div class="cat-icon">🎵</div>
+      <div><div class="cat-name">Español</div><div class="cat-desc">スペイン語学習・ラテン音楽・表現集</div></div>
+    </div>
+    <div class="cat-card" style="border-left:3px solid var(--blue);">
+      <div class="cat-icon">👑</div>
+      <div><div class="cat-name">Carrera</div><div class="cat-desc">女性のキャリア・ビジネス・お金の話</div></div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+
+  <section id="articles" class="section">
+    <div id="article-list"></div>
+  </section>
+
+  <!-- SCHEDULE -->
+
+  <section id="schedule" class="section">
+    <p style="font-size:14px;color:var(--muted);line-height:1.85;">
+      週3回の投稿からスタート。無理なく続けることが一番大切です🌺
+    </p>
+    <div class="sched-card">
+      <div class="sched-circle" style="background:rgba(232,84,122,.15);border:1px solid rgba(232,84,122,.35);color:var(--rose);">月</div>
+      <div>
+        <div class="sched-day">月曜</div>
+        <div class="sched-theme">Alma — 週の始まりに心を整える</div>
+      </div>
+    </div>
+    <div class="sched-card">
+      <div class="sched-circle" style="background:rgba(192,132,252,.15);border:1px solid rgba(192,132,252,.35);color:var(--violet);">水</div>
+      <div>
+        <div class="sched-day">水曜</div>
+        <div class="sched-theme">Amor / Carrera — 深いテーマを mid-week に</div>
+      </div>
+    </div>
+    <div class="sched-card">
+      <div class="sched-circle" style="background:rgba(52,211,153,.15);border:1px solid rgba(52,211,153,.35);color:var(--mint);">金</div>
+      <div>
+        <div class="sched-day">金曜</div>
+        <div class="sched-theme">Tropical Life / Español — 週末前に楽しい気分で</div>
+      </div>
+    </div>
+    <div class="card card-rose">
+      <div class="card-label label-rose">NEXT STEP</div>
+      <p class="next-step">
+        ① Noteでプロフィールとマガジンを設定する<br />
+        ② 記事01「エクアドル女性から学ぶ愛し方の哲学」を書く<br />
+        ③ Instagramアカウント「@alma.tropical」を作る
+      </p>
+    </div>
+  </section>
+
+</main>
+
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
